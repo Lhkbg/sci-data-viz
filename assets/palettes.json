@@ -1,0 +1,14 @@
+{
+  "okabe_ito": {
+    "type": "qualitative",
+    "colors": ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00", "#F0E442", "#000000"],
+    "names": ["blue", "orange", "bluish_green", "reddish_purple", "sky_blue", "vermillion", "yellow", "black"],
+    "note": "Okabe-Ito qualitative palette; direct labels, positions and non-empty redundant encodings remain necessary."
+  },
+  "sequential": {"type": "sequential", "cmap": "viridis"},
+  "diverging": {"type": "diverging", "cmap": "RdBu_r", "center": 0},
+  "markers": ["o", "s", "^", "D", "v", "P", "X", "*"],
+  "linestyles": ["-", "--", "-.", ":"],
+  "hatches": ["//", "\\\\", "xx", "..", "++", "oo", "--", "||"],
+  "redundancy_rule": "Categorical series use position/direct labels plus color and a distinct non-empty marker, line style or hatch."
+}
