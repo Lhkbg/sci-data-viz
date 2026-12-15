@@ -1,0 +1,33 @@
+{
+  "case_id": "synthetic-demo",
+  "task": "SYNTHETIC EXAMPLE ONLY: compare response across treatment groups and export 600 dpi figures.",
+  "data": {
+    "columns": ["treatment", "response"],
+    "rows": [
+      ["control", 10.1], ["control", 9.8], ["control", 10.4],
+      ["low", 11.2], ["low", 11.0], ["low", 11.6],
+      ["high", 12.8], ["high", 13.1], ["high", null]
+    ]
+  },
+  "data_dictionary": {
+    "treatment": {"description": "Synthetic treatment label", "kind": "categorical"},
+    "response": {"description": "Synthetic response", "unit": "arbitrary unit"}
+  },
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "case_id": {"type": "string"},
+      "status": {"type": "string", "enum": ["success", "partial", "failed"]},
+      "summary": {"type": "string"},
+      "figures": {"type": "array"},
+      "artifacts": {"type": "array"},
+      "sources": {"type": "array"},
+      "uncertainty": {"type": "array"},
+      "errors": {"type": "array"}
+    },
+    "required": ["case_id", "status", "summary", "figures", "artifacts", "sources", "uncertainty", "errors"],
+    "additionalProperties": false
+  },
+  "synthetic": true,
+  "note": "Illustrative interface example only; not an official case, baseline or prepared answer."
+}
